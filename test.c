@@ -27,5 +27,7 @@ int main()
        {
             printf("grade f");
        }
+       printf("hello github\n");
+       
        return 0;
 }
